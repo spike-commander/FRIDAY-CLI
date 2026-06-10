@@ -1,0 +1,38 @@
+FRIDAY CLI — Run Manual
+========================
+
+PREREQUISITES
+- Node.js v18+ installed
+- npm installed
+
+1. INSTALL DEPENDENCIES
+   npm install
+
+2. SET UP API KEYS
+   Copy .env.example → .env and fill in your keys:
+     GOOGLE_API_KEY   — https://aistudio.google.com → API keys (free, no billing)
+     GROQ_API_KEY     — https://console.groq.com/keys (free tier)
+   At least one of GOOGLE_API_KEY or GROQ_API_KEY is required.
+
+3. RUN IN DEV MODE (TypeScript directly, no build step)
+   npm run dev
+
+4. BUILD FOR PRODUCTION (optional)
+   npm run build
+   npm start
+
+5. COMMANDS INSIDE CLI
+   /help        — Show available commands
+   /clear       — Clear the screen
+   /exit        — Quit the CLI
+   /chrome      — Open Google Chrome
+   /screenshot  — Take a screenshot (saved as screenshot_<timestamp>.png)
+   /open <app>  — Open a specific app (e.g. /open notepad, /open calc)
+   /voice       — Record voice (5s) and transcribe via Groq STT, then answer
+
+6. LOCAL DATA FOLDER
+   Place text files in the data/ folder.
+   Supported: .txt, .md, .json, .csv, .yaml, .yml, .xml, .log,
+              .js, .ts, .py, .rb, .java, .c, .cpp, .h, .html,
+              .css, .sql, .sh, .ps1, .bat
+   FRIDAY will load them on start and answer based on their content.
