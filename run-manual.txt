@@ -29,10 +29,3 @@ PREREQUISITES
    /screenshot  — Take a screenshot (saved as screenshot_<timestamp>.png)
    /open <app>  — Open a specific app (e.g. /open notepad, /open calc)
    /voice       — Record voice (5s) and transcribe via Groq STT, then answer
-
-6. LOCAL DATA FOLDER
-   Place text files in the data/ folder.
-   Supported: .txt, .md, .json, .csv, .yaml, .yml, .xml, .log,
-              .js, .ts, .py, .rb, .java, .c, .cpp, .h, .html,
-              .css, .sql, .sh, .ps1, .bat
-   FRIDAY will load them on start and answer based on their content.
